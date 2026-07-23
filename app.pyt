@@ -37,7 +37,3 @@ else:
     token = st.text_input("Credencial de Seguridad", type="password")
     if st.button("Ejecutar"):
         st.json(core.nivel_4(token))
-    st.subheader("Captura de Cámara en Directo")
-    foto = st.camera_input("Activar sensor óptico frontal")
-    if foto:
-        st.success("Fotograma capturado y procesado con éxito.")
